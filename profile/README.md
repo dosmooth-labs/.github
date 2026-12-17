@@ -17,9 +17,16 @@ DoSmooth Labs exists out of genuine curiosity about new technology and learning 
 
 ---
 
-## Published Research & Official Links
+## Published Research & Open Engines
 
-- **DoSmooth Labs Portal & Studies:** [dosmoothlabs.com](https://dosmoothlabs.com) *(including [Study #01: AI Self-Reversal](https://dosmoothlabs.com/study-01/))*
+Full technical writeups, charts, and A4 PDF reports live on **[dosmoothlabs.com](https://dosmoothlabs.com)** — repositories here provide the verifiable code, benchmarks, and replication tooling behind them.
+
+| Release | Key Finding / Capability | Read & Verify |
+| :--- | :--- | :--- |
+| **Study #01 — AI Self-Reversal** *(Dec 2026)* | 9 leading AI models (5,400 logged responses): stepping from Fast to Mid-Tier did not reduce same-thread flip-flopping (`15.3%` vs. `14.8%`), while Flagship models collapsed reversals 45× to `0.3%`. | [Full Report & Open Dataset → `dosmoothlabs.com/study-01`](https://dosmoothlabs.com/study-01/) |
+
+### Official Links
+- **DoSmooth Labs Portal & Studies:** [dosmoothlabs.com](https://dosmoothlabs.com)
 - **Parent Company:** [DoSmooth Oy](https://dosmooth.com)
 - **Press & Media Kit:** [dosmooth.com/press](https://dosmooth.com/press)
 - **Contact & Security Inquiries:** `contact@dosmooth.com`
